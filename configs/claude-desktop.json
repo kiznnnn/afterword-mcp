@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "afterword": {
+      "command": "/Applications/Afterword.app/Contents/MacOS/afterword-mcp"
+    }
+  }
+}
