@@ -1,3 +1,5 @@
+<p align="left"><a href="https://getafterword.me"><img src="https://getafterword.me/icon-512.png" alt="Afterword for Mac" width="56" height="56" /></a></p>
+
 # Afterword MCP Server (`afterword-mcp`)
 
 Connect your **100% local, offline Mac meeting notes** to **Claude Code**, **Claude Desktop**, **Cursor**, and any Model Context Protocol (MCP) client — with **zero cloud APIs, zero open network ports, and 0 KB uploaded**.
